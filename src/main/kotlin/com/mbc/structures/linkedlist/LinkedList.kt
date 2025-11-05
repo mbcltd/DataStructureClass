@@ -7,7 +7,7 @@ fun linkedListOf(vararg elements: String): LinkedList =
     emptyLinkedList().apply { elements.forEach { add(it) } }
 
 class LinkedList(
-    val firstElement: LinkedListElement?
+    var firstElement: LinkedListElement?
 ) {
     fun add(element: String): Boolean = TODO()
     val size: Int = 0
@@ -16,5 +16,5 @@ class LinkedList(
 
 class LinkedListElement(
     val value: String,
-    val next: LinkedListElement?
+    var next: LinkedListElement?
 )
