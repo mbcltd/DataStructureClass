@@ -5,6 +5,10 @@
 
 ## Class 2: Linked lists round 2
 - Generic linked lists
+- Implement Iterator
+
+## Class 3: Linked lists round 3
+- Implement Collection
 
 ## Class n: Linked lists round n
 •	Doubly linked lists
